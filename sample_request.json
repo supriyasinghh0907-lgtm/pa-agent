@@ -1,0 +1,15 @@
+{
+  "case_id": "case-081",
+  "patient_id": "pt-081",
+  "payer_id": "northwind_commercial",
+  "drug": "adalimumab",
+  "quantity": 2,
+  "days_supply": 28,
+  "request_date": "2026-11-02",
+  "urgency": "standard",
+  "prescriber": {
+    "name": "Dr. Rosa Silva",
+    "specialty": "rheumatology",
+    "npi": "1446193355"
+  }
+}
