@@ -1,0 +1,100 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-035",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-035",
+        "name": [
+          {
+            "family": "Haddad",
+            "given": [
+              "Ana"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1979-07-08"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-035-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-035-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-035"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-035-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-035-2",
+        "subject": {
+          "reference": "Patient/pt-035"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.50",
+              "display": "Arthropathic psoriasis"
+            }
+          ],
+          "text": "Arthropathic psoriasis"
+        },
+        "onsetDateTime": "2024-03-05"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-035-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-035-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-035"
+        },
+        "date": "2026-10-22T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "QW5udWFsIHdlbGxuZXNzIHZpc2l0LiBJbW11bml6YXRpb25zIHVwIHRvIGRhdGUuIENvdW5zZWxlZCBvbiBkaWV0IGFuZCBhY3Rpdml0eS4="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

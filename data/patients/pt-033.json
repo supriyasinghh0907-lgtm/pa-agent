@@ -1,0 +1,100 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-033",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-033",
+        "name": [
+          {
+            "family": "Nguyen",
+            "given": [
+              "Tara"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1976-01-20"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-033-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-033-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-033"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-033-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-033-2",
+        "subject": {
+          "reference": "Patient/pt-033"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M06.9",
+              "display": "Rheumatoid arthritis, unspecified"
+            }
+          ],
+          "text": "Rheumatoid arthritis, unspecified"
+        },
+        "onsetDateTime": "2025-02-08"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-033-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-033-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-033"
+        },
+        "date": "2026-09-08T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "VGVsZWhlYWx0aCBjaGVjay1pbi4gTm8gbmV3IGNvbmNlcm5zIHRvZGF5LiBSZXZpZXdlZCBob21lIGV4ZXJjaXNlIHBsYW4u"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

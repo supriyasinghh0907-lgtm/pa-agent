@@ -1,0 +1,118 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-012",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-012",
+        "name": [
+          {
+            "family": "Nguyen",
+            "given": [
+              "Fatima"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1991-06-04"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-012-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-012-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-012"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-012-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-012-2",
+        "subject": {
+          "reference": "Patient/pt-012"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M06.9",
+              "display": "Rheumatoid arthritis, unspecified"
+            }
+          ],
+          "text": "Rheumatoid arthritis, unspecified"
+        },
+        "onsetDateTime": "2024-07-16"
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-012-3",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-012-3",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-012"
+        },
+        "medicationCodeableConcept": {
+          "text": "hydroxychloroquine 200 mg daily"
+        },
+        "effectivePeriod": {
+          "start": "2026-06-22",
+          "end": "2026-09-05"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-012-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-012-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-012"
+        },
+        "date": "2026-08-27T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "VGVsZWhlYWx0aCBjaGVjay1pbi4gTm8gbmV3IGNvbmNlcm5zIHRvZGF5LiBSZXZpZXdlZCBob21lIGV4ZXJjaXNlIHBsYW4u"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

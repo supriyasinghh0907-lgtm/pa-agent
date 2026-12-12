@@ -1,0 +1,78 @@
+# Synthetic payer. Criteria are simplified versions of publicly posted
+# commercial prior authorization criteria. Not real coverage policy.
+payer_id: northwind_commercial
+name: Northwind Health (commercial)
+plan_type: commercial
+policy_file: northwind_commercial.md
+
+drugs:
+  adalimumab:
+    display: Adalimumab (Humira and biosimilars)
+    tier: specialty
+    on_formulary: true
+    requires_pa: true
+    criteria:
+      - id: dx
+        type: diagnosis_in
+        description: Diagnosis of rheumatoid arthritis, psoriatic arthritis, Crohn's disease, or ulcerative colitis
+        codes: [M05, M06, L40.5, K50, K51]
+        policy_ref: NW-ADA-1
+      - id: step
+        type: tried_and_failed
+        description: At least 90 days of methotrexate with inadequate response
+        drugs: [methotrexate]
+        min_days: 90
+        note_keywords: [methotrexate]
+        policy_ref: NW-ADA-2
+      - id: specialist
+        type: prescriber_specialty_in
+        description: Prescribed by or in consultation with a rheumatologist, gastroenterologist, or dermatologist
+        specialties: [rheumatology, gastroenterology, dermatology]
+        policy_ref: NW-ADA-3
+    quantity_limit: {units: 2, days: 28}
+
+  semaglutide_ozempic:
+    display: Semaglutide for type 2 diabetes (Ozempic)
+    tier: preferred_brand
+    on_formulary: true
+    requires_pa: true
+    criteria:
+      - id: dx
+        type: diagnosis_in
+        description: Diagnosis of type 2 diabetes
+        codes: [E11]
+        policy_ref: NW-SEM-1
+      - id: step
+        type: tried_and_failed
+        description: At least 90 days of metformin
+        drugs: [metformin]
+        min_days: 90
+        note_keywords: [metformin]
+        policy_ref: NW-SEM-2
+    quantity_limit: {units: 1, days: 28}
+
+  semaglutide_wegovy:
+    display: Semaglutide for weight management (Wegovy)
+    tier: non_preferred_brand
+    on_formulary: true
+    requires_pa: true
+    criteria:
+      - id: age
+        type: age_min
+        description: Patient is 18 or older
+        years: 18
+        policy_ref: NW-WEG-1
+      - id: bmi
+        type: lab_min
+        description: Body mass index of 30 or higher (simplified from the usual 30, or 27 with a weight-related condition)
+        loinc: 39156-5
+        min_value: 30
+        note_keywords: [BMI, body mass index]
+        policy_ref: NW-WEG-2
+    quantity_limit: {units: 1, days: 28}
+
+  atorvastatin:
+    display: Atorvastatin (generic)
+    tier: generic
+    on_formulary: true
+    requires_pa: false

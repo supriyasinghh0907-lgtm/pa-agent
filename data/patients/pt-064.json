@@ -1,0 +1,97 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-064",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-064",
+        "name": [
+          {
+            "family": "Fofana",
+            "given": [
+              "Gus"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1991-01-31"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-064-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-064-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-064"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/obs-pt-064-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-pt-064-2",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/pt-064"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 28.2,
+          "unit": "kg/m2"
+        },
+        "effectiveDateTime": "2026-10-11"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-064-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-064-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-064"
+        },
+        "date": "2026-10-18T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "QW5udWFsIHdlbGxuZXNzIHZpc2l0LiBJbW11bml6YXRpb25zIHVwIHRvIGRhdGUuIENvdW5zZWxlZCBvbiBkaWV0IGFuZCBhY3Rpdml0eS4="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

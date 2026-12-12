@@ -1,0 +1,90 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-037",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-037",
+        "name": [
+          {
+            "family": "Nguyen",
+            "given": [
+              "Tara"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1976-05-25"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-037-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-037-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-037"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-037-2",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-037-2",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-037"
+        },
+        "medicationCodeableConcept": {
+          "text": "methotrexate 15 mg weekly"
+        },
+        "effectivePeriod": {
+          "start": "2026-05-20",
+          "end": "2026-09-17"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-037-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-037-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-037"
+        },
+        "date": "2026-09-28T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "VGVsZWhlYWx0aCBjaGVjay1pbi4gTm8gbmV3IGNvbmNlcm5zIHRvZGF5LiBSZXZpZXdlZCBob21lIGV4ZXJjaXNlIHBsYW4u"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

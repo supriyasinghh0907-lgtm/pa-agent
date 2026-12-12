@@ -1,0 +1,65 @@
+# Synthetic Medicare Part D plan. Criteria are simplified and illustrative.
+# Weight-loss-only drugs are shown as off formulary, reflecting the general
+# Part D exclusion for weight loss; real plans have exceptions.
+payer_id: summit_medicare_partd
+name: Summit Medicare Rx (Part D)
+plan_type: medicare_part_d
+policy_file: summit_medicare_partd.md
+
+drugs:
+  adalimumab:
+    display: Adalimumab (Humira and biosimilars)
+    tier: specialty
+    on_formulary: true
+    requires_pa: true
+    criteria:
+      - id: dx
+        type: diagnosis_in
+        description: Diagnosis of rheumatoid arthritis, psoriatic arthritis, Crohn's disease, or ulcerative colitis
+        codes: [M05, M06, L40.5, K50, K51]
+        policy_ref: SM-ADA-1
+      - id: step
+        type: tried_and_failed
+        description: At least 60 days of one conventional drug (methotrexate, sulfasalazine, or hydroxychloroquine)
+        drugs: [methotrexate, sulfasalazine, hydroxychloroquine]
+        min_days: 60
+        note_keywords: [methotrexate, sulfasalazine, hydroxychloroquine]
+        policy_ref: SM-ADA-2
+      - id: specialist
+        type: prescriber_specialty_in
+        description: Prescribed by a rheumatologist, gastroenterologist, or dermatologist
+        specialties: [rheumatology, gastroenterology, dermatology]
+        policy_ref: SM-ADA-3
+    quantity_limit: {units: 2, days: 28}
+
+  semaglutide_ozempic:
+    display: Semaglutide for type 2 diabetes (Ozempic)
+    tier: preferred_brand
+    on_formulary: true
+    requires_pa: true
+    criteria:
+      - id: dx
+        type: diagnosis_in
+        description: Diagnosis of type 2 diabetes (excludes use for weight loss alone)
+        codes: [E11]
+        policy_ref: SM-SEM-1
+      - id: step
+        type: tried_and_failed
+        description: At least 90 days of metformin
+        drugs: [metformin]
+        min_days: 90
+        note_keywords: [metformin]
+        policy_ref: SM-SEM-2
+    quantity_limit: {units: 1, days: 28}
+
+  semaglutide_wegovy:
+    display: Semaglutide for weight management (Wegovy)
+    tier: excluded
+    on_formulary: false
+    requires_pa: true
+
+  atorvastatin:
+    display: Atorvastatin (generic)
+    tier: generic
+    on_formulary: true
+    requires_pa: false

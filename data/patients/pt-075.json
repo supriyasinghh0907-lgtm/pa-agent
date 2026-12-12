@@ -1,0 +1,118 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-075",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-075",
+        "name": [
+          {
+            "family": "Lopez",
+            "given": [
+              "Nia"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1993-03-06"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-075-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-075-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-075"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-075-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-075-2",
+        "subject": {
+          "reference": "Patient/pt-075"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.9",
+              "display": "Type 2 diabetes mellitus without complications"
+            }
+          ],
+          "text": "Type 2 diabetes mellitus without complications"
+        },
+        "onsetDateTime": "2024-03-20"
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-075-3",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-075-3",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-075"
+        },
+        "medicationCodeableConcept": {
+          "text": "metformin 1000 mg twice daily"
+        },
+        "effectivePeriod": {
+          "start": "2026-07-28",
+          "end": "2026-09-11"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-075-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-075-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-075"
+        },
+        "date": "2026-10-10T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "Rm9sbG93LXVwIHZpc2l0LiBQYXRpZW50IHJlcG9ydHMgc3RhYmxlIGVuZXJneSBhbmQgZ29vZCBzbGVlcC4gVml0YWxzIHdpdGhpbiBub3JtYWwgbGltaXRzLg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

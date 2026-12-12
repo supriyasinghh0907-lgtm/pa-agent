@@ -1,0 +1,118 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-008",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-008",
+        "name": [
+          {
+            "family": "Brooks",
+            "given": [
+              "Hana"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1955-05-19"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-008-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-008-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-008"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-008-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-008-2",
+        "subject": {
+          "reference": "Patient/pt-008"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.50",
+              "display": "Arthropathic psoriasis"
+            }
+          ],
+          "text": "Arthropathic psoriasis"
+        },
+        "onsetDateTime": "2023-10-08"
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-008-3",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-008-3",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-008"
+        },
+        "medicationCodeableConcept": {
+          "text": "sulfasalazine 1000 mg twice daily"
+        },
+        "effectivePeriod": {
+          "start": "2026-08-05",
+          "end": "2026-10-19"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-008-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-008-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-008"
+        },
+        "date": "2026-08-19T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "VGVsZWhlYWx0aCBjaGVjay1pbi4gTm8gbmV3IGNvbmNlcm5zIHRvZGF5LiBSZXZpZXdlZCBob21lIGV4ZXJjaXNlIHBsYW4u"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

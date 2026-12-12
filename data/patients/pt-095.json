@@ -1,0 +1,118 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-095",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-095",
+        "name": [
+          {
+            "family": "Tanaka",
+            "given": [
+              "Mateo"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1955-06-20"
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-095-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-095-2",
+        "subject": {
+          "reference": "Patient/pt-095"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M06.9",
+              "display": "Rheumatoid arthritis, unspecified"
+            }
+          ],
+          "text": "Rheumatoid arthritis, unspecified"
+        },
+        "onsetDateTime": "2024-09-15"
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-095-3",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-095-3",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-095"
+        },
+        "medicationCodeableConcept": {
+          "text": "methotrexate 15 mg weekly"
+        },
+        "effectivePeriod": {
+          "start": "2026-05-26",
+          "end": "2026-09-23"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-095-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-095-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-095"
+        },
+        "date": "2026-08-12T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "Rm9sbG93LXVwIHZpc2l0LiBQYXRpZW50IHJlcG9ydHMgc3RhYmxlIGVuZXJneSBhbmQgZ29vZCBzbGVlcC4gVml0YWxzIHdpdGhpbiBub3JtYWwgbGltaXRzLg=="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-095-5",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-095-5",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-095"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    }
+  ]
+}

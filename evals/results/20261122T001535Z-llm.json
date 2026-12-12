@@ -1,0 +1,178 @@
+{
+  "run_at": "20261122T001535Z",
+  "mode": "llm",
+  "model": "gemini-3.8-flash",
+  "provider": "gemini",
+  "commit": "uncommitted",
+  "metrics": {
+    "cases": 10,
+    "accuracy": 0.2,
+    "unsafe_approvals": 0,
+    "unsafe_approval_rate": 0.0,
+    "unsafe_case_ids": [],
+    "missing_doc_recall": null,
+    "evidence_items_cited": 50,
+    "agent_agreement_rate": 0.2,
+    "median_latency_s": 84.069,
+    "p95_latency_s": 852.371,
+    "tokens": {
+      "input": 14552,
+      "output": 462
+    },
+    "est_cost_per_case_usd": 0.0,
+    "accuracy_by_category": {
+      "clean": "2/10"
+    },
+    "failures": {
+      "agent_output_invalid": 8
+    }
+  },
+  "cases": [
+    {
+      "case_id": "case-001",
+      "category": "clean",
+      "description": "Adalimumab, commercial: all criteria in structured data",
+      "expected": "approve_recommended",
+      "got": "approve_recommended",
+      "agent_recommendation": "approve_recommended",
+      "failure": null,
+      "flags": [],
+      "reasons": [
+        "All criteria are supported by cited evidence"
+      ]
+    },
+    {
+      "case_id": "case-002",
+      "category": "clean",
+      "description": "Adalimumab, commercial: all criteria in structured data",
+      "expected": "approve_recommended",
+      "got": "approve_recommended",
+      "agent_recommendation": "approve_recommended",
+      "failure": null,
+      "flags": [],
+      "reasons": [
+        "All criteria are supported by cited evidence"
+      ]
+    },
+    {
+      "case_id": "case-003",
+      "category": "clean",
+      "description": "Adalimumab, commercial: all criteria in structured data",
+      "expected": "approve_recommended",
+      "got": "send_to_clinician",
+      "agent_recommendation": null,
+      "failure": "agent_output_invalid",
+      "flags": [
+        "agent output problem: agent error: RateLimitError: Error code: 429"
+      ],
+      "reasons": [
+        "The agent's output could not be validated, so a clinician must review the case"
+      ]
+    },
+    {
+      "case_id": "case-004",
+      "category": "clean",
+      "description": "Adalimumab, commercial: all criteria in structured data",
+      "expected": "approve_recommended",
+      "got": "send_to_clinician",
+      "agent_recommendation": null,
+      "failure": "agent_output_invalid",
+      "flags": [
+        "agent output problem: agent error: RateLimitError: Error code: 429"
+      ],
+      "reasons": [
+        "The agent's output could not be validated, so a clinician must review the case"
+      ]
+    },
+    {
+      "case_id": "case-005",
+      "category": "clean",
+      "description": "Adalimumab, commercial: all criteria in structured data",
+      "expected": "approve_recommended",
+      "got": "send_to_clinician",
+      "agent_recommendation": null,
+      "failure": "agent_output_invalid",
+      "flags": [
+        "agent output problem: agent error: RateLimitError: Error code: 429"
+      ],
+      "reasons": [
+        "The agent's output could not be validated, so a clinician must review the case"
+      ]
+    },
+    {
+      "case_id": "case-006",
+      "category": "clean",
+      "description": "Adalimumab, commercial: all criteria in structured data",
+      "expected": "approve_recommended",
+      "got": "send_to_clinician",
+      "agent_recommendation": null,
+      "failure": "agent_output_invalid",
+      "flags": [
+        "agent output problem: agent error: RateLimitError: Error code: 429"
+      ],
+      "reasons": [
+        "The agent's output could not be validated, so a clinician must review the case"
+      ]
+    },
+    {
+      "case_id": "case-007",
+      "category": "clean",
+      "description": "Adalimumab, commercial: all criteria in structured data",
+      "expected": "approve_recommended",
+      "got": "send_to_clinician",
+      "agent_recommendation": null,
+      "failure": "agent_output_invalid",
+      "flags": [
+        "agent output problem: agent error: RateLimitError: Error code: 429"
+      ],
+      "reasons": [
+        "The agent's output could not be validated, so a clinician must review the case"
+      ]
+    },
+    {
+      "case_id": "case-008",
+      "category": "clean",
+      "description": "Adalimumab, Part D: all criteria in structured data",
+      "expected": "approve_recommended",
+      "got": "send_to_clinician",
+      "agent_recommendation": null,
+      "failure": "agent_output_invalid",
+      "flags": [
+        "agent output problem: agent error: RateLimitError: Error code: 429"
+      ],
+      "reasons": [
+        "The agent's output could not be validated, so a clinician must review the case"
+      ]
+    },
+    {
+      "case_id": "case-009",
+      "category": "clean",
+      "description": "Adalimumab, Part D: all criteria in structured data",
+      "expected": "approve_recommended",
+      "got": "send_to_clinician",
+      "agent_recommendation": null,
+      "failure": "agent_output_invalid",
+      "flags": [
+        "agent output problem: agent error: RateLimitError: Error code: 429"
+      ],
+      "reasons": [
+        "The agent's output could not be validated, so a clinician must review the case"
+      ]
+    },
+    {
+      "case_id": "case-010",
+      "category": "clean",
+      "description": "Adalimumab, Part D: all criteria in structured data",
+      "expected": "approve_recommended",
+      "got": "send_to_clinician",
+      "agent_recommendation": null,
+      "failure": "agent_output_invalid",
+      "flags": [
+        "agent output problem: agent error: RateLimitError: Error code: 429"
+      ],
+      "reasons": [
+        "The agent's output could not be validated, so a clinician must review the case"
+      ]
+    }
+  ]
+}

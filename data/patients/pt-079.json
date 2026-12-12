@@ -1,0 +1,126 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-079",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-079",
+        "name": [
+          {
+            "family": "Eriksen",
+            "given": [
+              "Priya"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1969-09-02"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-079-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-079-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-079"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-079-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-079-2",
+        "subject": {
+          "reference": "Patient/pt-079"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.9",
+              "display": "Type 2 diabetes mellitus without complications"
+            }
+          ],
+          "text": "Type 2 diabetes mellitus without complications"
+        },
+        "onsetDateTime": "2023-03-01"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-079-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-079-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-079"
+        },
+        "date": "2026-09-07T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "QW5udWFsIHdlbGxuZXNzIHZpc2l0LiBJbW11bml6YXRpb25zIHVwIHRvIGRhdGUuIENvdW5zZWxlZCBvbiBkaWV0IGFuZCBhY3Rpdml0eS4="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-079-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-079-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-079"
+        },
+        "date": "2026-10-12T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlhYmV0ZXMgZm9sbG93LXVwLiBQYXRpZW50IHRvb2sgbWV0Zm9ybWluIDEwMDAgbWcgdHdpY2UgZGFpbHkgZm9yIDggbW9udGhzOyBBMWMgcmVtYWlucyBhYm92ZSBnb2FsLg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

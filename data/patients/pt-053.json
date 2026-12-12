@@ -1,0 +1,72 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-053",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-053",
+        "name": [
+          {
+            "family": "Ito",
+            "given": [
+              "Chen"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1981-03-31"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-053-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-053-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-053"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-053-2",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-053-2",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-053"
+        },
+        "date": "2026-09-16T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "Rm9sbG93LXVwIHZpc2l0LiBQYXRpZW50IHJlcG9ydHMgc3RhYmxlIGVuZXJneSBhbmQgZ29vZCBzbGVlcC4gVml0YWxzIHdpdGhpbiBub3JtYWwgbGltaXRzLg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

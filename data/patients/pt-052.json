@@ -1,0 +1,72 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-052",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-052",
+        "name": [
+          {
+            "family": "Brooks",
+            "given": [
+              "Ivan"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1969-07-31"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-052-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-052-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-052"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-052-2",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-052-2",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-052"
+        },
+        "date": "2026-09-02T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "VGVsZWhlYWx0aCBjaGVjay1pbi4gTm8gbmV3IGNvbmNlcm5zIHRvZGF5LiBSZXZpZXdlZCBob21lIGV4ZXJjaXNlIHBsYW4u"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

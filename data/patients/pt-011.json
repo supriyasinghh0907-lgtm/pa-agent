@@ -1,0 +1,118 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-011",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-011",
+        "name": [
+          {
+            "family": "Walsh",
+            "given": [
+              "Omar"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1974-04-20"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-011-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-011-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-011"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-011-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-011-2",
+        "subject": {
+          "reference": "Patient/pt-011"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "K50.90",
+              "display": "Crohn's disease, unspecified"
+            }
+          ],
+          "text": "Crohn's disease, unspecified"
+        },
+        "onsetDateTime": "2025-12-14"
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-011-3",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-011-3",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-011"
+        },
+        "medicationCodeableConcept": {
+          "text": "hydroxychloroquine 200 mg daily"
+        },
+        "effectivePeriod": {
+          "start": "2026-06-24",
+          "end": "2026-09-07"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-011-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-011-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-011"
+        },
+        "date": "2026-08-04T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "Rm9sbG93LXVwIHZpc2l0LiBQYXRpZW50IHJlcG9ydHMgc3RhYmxlIGVuZXJneSBhbmQgZ29vZCBzbGVlcC4gVml0YWxzIHdpdGhpbiBub3JtYWwgbGltaXRzLg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

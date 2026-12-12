@@ -1,0 +1,90 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-044",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-044",
+        "name": [
+          {
+            "family": "Haddad",
+            "given": [
+              "Fatima"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1992-03-29"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-044-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-044-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-044"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-044-2",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-044-2",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-044"
+        },
+        "medicationCodeableConcept": {
+          "text": "metformin 1000 mg twice daily"
+        },
+        "effectivePeriod": {
+          "start": "2026-04-23",
+          "end": "2026-10-20"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-044-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-044-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-044"
+        },
+        "date": "2026-10-15T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "VGVsZWhlYWx0aCBjaGVjay1pbi4gTm8gbmV3IGNvbmNlcm5zIHRvZGF5LiBSZXZpZXdlZCBob21lIGV4ZXJjaXNlIHBsYW4u"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

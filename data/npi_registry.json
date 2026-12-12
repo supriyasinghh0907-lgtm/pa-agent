@@ -1,0 +1,542 @@
+{
+  "1858224128": {
+    "name": "Dr. Dara Alvarez",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1039993153": {
+    "name": "Dr. Chen Garcia",
+    "specialty": "gastroenterology",
+    "status": "active"
+  },
+  "1790899011": {
+    "name": "Dr. Ivan Alvarez",
+    "specialty": "gastroenterology",
+    "status": "active"
+  },
+  "1129810523": {
+    "name": "Dr. Lena Lopez",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1393497221": {
+    "name": "Dr. Uma Walsh",
+    "specialty": "gastroenterology",
+    "status": "active"
+  },
+  "1312446630": {
+    "name": "Dr. Dara Mensah",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1869778377": {
+    "name": "Dr. Chen Walsh",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1923635340": {
+    "name": "Dr. Rosa Haddad",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1963568229": {
+    "name": "Dr. Kofi Garcia",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1575034149": {
+    "name": "Dr. Sam Mensah",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1566613513": {
+    "name": "Dr. Tara Chowdhury",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1720709371": {
+    "name": "Dr. Ivan Kim",
+    "specialty": "gastroenterology",
+    "status": "active"
+  },
+  "1142822182": {
+    "name": "Dr. Uma Jensen",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1000767586": {
+    "name": "Dr. Tara Kim",
+    "specialty": "endocrinology",
+    "status": "active"
+  },
+  "1114962115": {
+    "name": "Dr. Yusuf Patel",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1567926120": {
+    "name": "Dr. Gus Silva",
+    "specialty": "endocrinology",
+    "status": "active"
+  },
+  "1301583666": {
+    "name": "Dr. Chen Kim",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1042161756": {
+    "name": "Dr. Kofi Chowdhury",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1634408318": {
+    "name": "Dr. Hana Patel",
+    "specialty": "endocrinology",
+    "status": "active"
+  },
+  "1072707338": {
+    "name": "Dr. Victor Diaz",
+    "specialty": "endocrinology",
+    "status": "active"
+  },
+  "1246273472": {
+    "name": "Dr. Ivan Okafor",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1223218995": {
+    "name": "Dr. Nia Patel",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1567751031": {
+    "name": "Dr. Wen Silva",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1067299903": {
+    "name": "Dr. Sam Patel",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1541938373": {
+    "name": "Dr. Dara Tanaka",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1898890987": {
+    "name": "Dr. Wen Kim",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1615100413": {
+    "name": "Dr. Tara Tanaka",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1495970869": {
+    "name": "Dr. Jo Fofana",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1154925733": {
+    "name": "Dr. Dara Silva",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1655696353": {
+    "name": "Dr. Ivan Brooks",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1994863284": {
+    "name": "Dr. Omar Silva",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1781831106": {
+    "name": "Dr. Rosa Eriksen",
+    "specialty": "gastroenterology",
+    "status": "active"
+  },
+  "1334913146": {
+    "name": "Dr. Victor Diaz",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1033267695": {
+    "name": "Dr. Fatima Kim",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1267862112": {
+    "name": "Dr. Omar Lopez",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1374635229": {
+    "name": "Dr. Lena Reyes",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1145495432": {
+    "name": "Dr. Tara Nguyen",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1059574594": {
+    "name": "Dr. Wen Nguyen",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1443186980": {
+    "name": "Dr. Tara Kim",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1170842797": {
+    "name": "Dr. Gus Nguyen",
+    "specialty": "endocrinology",
+    "status": "active"
+  },
+  "1282102429": {
+    "name": "Dr. Nia Tanaka",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1113810646": {
+    "name": "Dr. Jo Reyes",
+    "specialty": "endocrinology",
+    "status": "active"
+  },
+  "1328622091": {
+    "name": "Dr. Priya Walsh",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1327470377": {
+    "name": "Dr. Eli Alvarez",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1178964718": {
+    "name": "Dr. Omar Reyes",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1637097241": {
+    "name": "Dr. Omar Ito",
+    "specialty": "endocrinology",
+    "status": "active"
+  },
+  "1957703709": {
+    "name": "Dr. Jo Haddad",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1514101264": {
+    "name": "Dr. Wen Eriksen",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1277608414": {
+    "name": "Dr. Nia Mensah",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1523431215": {
+    "name": "Dr. Nia Silva",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1521915300": {
+    "name": "Dr. Kofi Mensah",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1862683970": {
+    "name": "Dr. Nia Eriksen",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1438685012": {
+    "name": "Dr. Kofi Mensah",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1300945890": {
+    "name": "Dr. Uma Chowdhury",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1898532456": {
+    "name": "Dr. Dara Tanaka",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1145087684": {
+    "name": "Dr. Sam Alvarez",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1805858820": {
+    "name": "Dr. Dara Tanaka",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1563793292": {
+    "name": "Dr. Priya Diaz",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1722323445": {
+    "name": "Dr. Priya Okafor",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1819173349": {
+    "name": "Dr. Victor Mensah",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1375351263": {
+    "name": "Dr. Tara Ito",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1866916194": {
+    "name": "Dr. Wen Patel",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1742858826": {
+    "name": "Dr. Quinn Lopez",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1968091441": {
+    "name": "Dr. Gus Kim",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1397615273": {
+    "name": "Dr. Hana Lopez",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1137690800": {
+    "name": "Dr. Ana Tanaka",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1087702472": {
+    "name": "Dr. Mateo Patel",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1749032946": {
+    "name": "Dr. Nia Walsh",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1818232757": {
+    "name": "Dr. Yusuf Diaz",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1548303001": {
+    "name": "Dr. Omar Walsh",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1922592427": {
+    "name": "Dr. Hana Ito",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1095844662": {
+    "name": "Dr. Ben Fofana",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1671722381": {
+    "name": "Dr. Rosa Patel",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1307257141": {
+    "name": "Dr. Victor Tanaka",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1785616123": {
+    "name": "Dr. Nia Patel",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1552500682": {
+    "name": "Dr. Wen Patel",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1155587334": {
+    "name": "Dr. Mateo Reyes",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1273211247": {
+    "name": "Dr. Ivan Silva",
+    "specialty": "gastroenterology",
+    "status": "active"
+  },
+  "1741219293": {
+    "name": "Dr. Nia Chowdhury",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1633802669": {
+    "name": "Dr. Hana Okafor",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1456172828": {
+    "name": "Dr. Quinn Ito",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1446193355": {
+    "name": "Dr. Rosa Silva",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1999526332": {
+    "name": "Dr. Priya Mensah",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1133830772": {
+    "name": "Dr. Quinn Okafor",
+    "specialty": "family medicine",
+    "status": "active"
+  },
+  "1440993263": {
+    "name": "Dr. Victor Silva",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1305326914": {
+    "name": "Dr. Yusuf Chowdhury",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1393751569": {
+    "name": "Dr. Lena Lopez",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1513442263": {
+    "name": "Dr. Tara Haddad",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1386052686": {
+    "name": "Dr. Victor Silva",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1648550881": {
+    "name": "Dr. Dara Haddad",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1759577061": {
+    "name": "Dr. Victor Brooks",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1967613682": {
+    "name": "Dr. Victor Eriksen",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1396090544": {
+    "name": "Dr. Kofi Nguyen",
+    "specialty": "gastroenterology",
+    "status": "active"
+  },
+  "1454615919": {
+    "name": "Dr. Dara Okafor",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1720175169": {
+    "name": "Dr. Dara Okafor",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1753508237": {
+    "name": "Dr. Kofi Walsh",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1049945276": {
+    "name": "Dr. Jo Patel",
+    "specialty": "gastroenterology",
+    "status": "active"
+  },
+  "1996256602": {
+    "name": "Dr. Yusuf Eriksen",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1595098702": {
+    "name": "Dr. Omar Haddad",
+    "specialty": "dermatology",
+    "status": "active"
+  },
+  "1610311320": {
+    "name": "Dr. Chen Garcia",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1278041912": {
+    "name": "Dr. Sam Garcia",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1297359048": {
+    "name": "Dr. Tara Brooks",
+    "specialty": "gastroenterology",
+    "status": "active"
+  },
+  "1920864471": {
+    "name": "Dr. Dara Patel",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1837944754": {
+    "name": "Dr. Uma Tanaka",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1133115075": {
+    "name": "Dr. Wen Diaz",
+    "specialty": "internal medicine",
+    "status": "active"
+  },
+  "1558331850": {
+    "name": "Dr. Yusuf Diaz",
+    "specialty": "rheumatology",
+    "status": "active"
+  },
+  "1122439833": {
+    "name": "Dr. Chen Chowdhury",
+    "specialty": "dermatology",
+    "status": "deactivated"
+  },
+  "1164056057": {
+    "name": "Dr. Nia Lopez",
+    "specialty": "family medicine",
+    "status": "active"
+  }
+}

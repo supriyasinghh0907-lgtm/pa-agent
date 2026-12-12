@@ -1,0 +1,97 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-068",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-068",
+        "name": [
+          {
+            "family": "Reyes",
+            "given": [
+              "Mateo"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2010-07-09"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-068-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-068-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-068"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/obs-pt-068-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-pt-068-2",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/pt-068"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 37.5,
+          "unit": "kg/m2"
+        },
+        "effectiveDateTime": "2026-10-09"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-068-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-068-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-068"
+        },
+        "date": "2026-09-21T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "UGF0aWVudCBjYWxsZWQgd2l0aCBxdWVzdGlvbnMgYWJvdXQgcGhhcm1hY3kgaG91cnMuIE5vIGNsaW5pY2FsIGNoYW5nZXMu"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

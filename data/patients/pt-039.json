@@ -1,0 +1,100 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-039",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-039",
+        "name": [
+          {
+            "family": "Jensen",
+            "given": [
+              "Quinn"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1956-08-30"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-039-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-039-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-039"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-039-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-039-2",
+        "subject": {
+          "reference": "Patient/pt-039"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.9",
+              "display": "Type 2 diabetes mellitus without complications"
+            }
+          ],
+          "text": "Type 2 diabetes mellitus without complications"
+        },
+        "onsetDateTime": "2024-03-09"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-039-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-039-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-039"
+        },
+        "date": "2026-09-23T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "UGF0aWVudCBjYWxsZWQgd2l0aCBxdWVzdGlvbnMgYWJvdXQgcGhhcm1hY3kgaG91cnMuIE5vIGNsaW5pY2FsIGNoYW5nZXMu"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

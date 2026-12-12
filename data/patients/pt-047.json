@@ -1,0 +1,72 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-047",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-047",
+        "name": [
+          {
+            "family": "Kim",
+            "given": [
+              "Rosa"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1981-05-14"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-047-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-047-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-047"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-047-2",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-047-2",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-047"
+        },
+        "date": "2026-10-11T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "VGVsZWhlYWx0aCBjaGVjay1pbi4gTm8gbmV3IGNvbmNlcm5zIHRvZGF5LiBSZXZpZXdlZCBob21lIGV4ZXJjaXNlIHBsYW4u"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

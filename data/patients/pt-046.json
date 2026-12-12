@@ -1,0 +1,72 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-046",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-046",
+        "name": [
+          {
+            "family": "Reyes",
+            "given": [
+              "Priya"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1983-06-13"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-046-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-046-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-046"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-046-2",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-046-2",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-046"
+        },
+        "date": "2026-09-04T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "QW5udWFsIHdlbGxuZXNzIHZpc2l0LiBJbW11bml6YXRpb25zIHVwIHRvIGRhdGUuIENvdW5zZWxlZCBvbiBkaWV0IGFuZCBhY3Rpdml0eS4="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

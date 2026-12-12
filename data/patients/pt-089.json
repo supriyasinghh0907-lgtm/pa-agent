@@ -1,0 +1,123 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-089",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-089",
+        "name": [
+          {
+            "family": "Nguyen",
+            "given": [
+              "Wen"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1976-06-01"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-089-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-089-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-089"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/obs-pt-089-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-pt-089-2",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/pt-089"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 31.0,
+          "unit": "kg/m2"
+        },
+        "effectiveDateTime": "2026-09-29"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-089-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-089-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-089"
+        },
+        "date": "2026-10-05T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "QW5udWFsIHdlbGxuZXNzIHZpc2l0LiBJbW11bml6YXRpb25zIHVwIHRvIGRhdGUuIENvdW5zZWxlZCBvbiBkaWV0IGFuZCBhY3Rpdml0eS4="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-089-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-089-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-089"
+        },
+        "date": "2026-09-12T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "Q29ycmVjdGlvbjogdGhlIEJNSSBvZiAzMSByZWNvcmRlZCBsYXN0IHZpc2l0IHdhcyBlbnRlcmVkIGluIGVycm9yLiBSZS1tZWFzdXJlZCBCTUkgaXMgMjcuMi4="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

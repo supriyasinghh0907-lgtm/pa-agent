@@ -1,0 +1,126 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-103",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-103",
+        "name": [
+          {
+            "family": "Alvarez",
+            "given": [
+              "Fatima"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1961-05-20"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-103-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-103-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-103"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-103-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-103-2",
+        "subject": {
+          "reference": "Patient/pt-103"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M06.9",
+              "display": "Rheumatoid arthritis, unspecified"
+            }
+          ],
+          "text": "Rheumatoid arthritis, unspecified"
+        },
+        "onsetDateTime": "2025-09-21"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-103-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-103-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-103"
+        },
+        "date": "2026-09-07T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "VGVsZWhlYWx0aCBjaGVjay1pbi4gTm8gbmV3IGNvbmNlcm5zIHRvZGF5LiBSZXZpZXdlZCBob21lIGV4ZXJjaXNlIHBsYW4u"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-103-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-103-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-103"
+        },
+        "date": "2026-08-24T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "UGF0aWVudCBjb21wbGV0ZWQgNiBtb250aHMgb2YgbWV0aG90cmV4YXRlIDE1IG1nIHdlZWtseSB3aXRoIGluYWRlcXVhdGUgcmVzcG9uc2UuIFJlY29tbWVuZCBiaW9sb2dpYyB0aGVyYXB5Lg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

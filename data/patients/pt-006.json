@@ -1,0 +1,118 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-006",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-006",
+        "name": [
+          {
+            "family": "Lopez",
+            "given": [
+              "Fatima"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1981-03-14"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-006-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-006-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-006"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-006-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-006-2",
+        "subject": {
+          "reference": "Patient/pt-006"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.50",
+              "display": "Arthropathic psoriasis"
+            }
+          ],
+          "text": "Arthropathic psoriasis"
+        },
+        "onsetDateTime": "2024-11-03"
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-006-3",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-006-3",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-006"
+        },
+        "medicationCodeableConcept": {
+          "text": "methotrexate 15 mg weekly"
+        },
+        "effectivePeriod": {
+          "start": "2026-05-14",
+          "end": "2026-09-11"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-006-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-006-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-006"
+        },
+        "date": "2026-08-04T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "QW5udWFsIHdlbGxuZXNzIHZpc2l0LiBJbW11bml6YXRpb25zIHVwIHRvIGRhdGUuIENvdW5zZWxlZCBvbiBkaWV0IGFuZCBhY3Rpdml0eS4="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

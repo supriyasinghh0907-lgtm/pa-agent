@@ -1,0 +1,72 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-048",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-048",
+        "name": [
+          {
+            "family": "Nguyen",
+            "given": [
+              "Nia"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1985-09-30"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-048-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-048-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-048"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-048-2",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-048-2",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-048"
+        },
+        "date": "2026-09-07T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "UGF0aWVudCBjYWxsZWQgd2l0aCBxdWVzdGlvbnMgYWJvdXQgcGhhcm1hY3kgaG91cnMuIE5vIGNsaW5pY2FsIGNoYW5nZXMu"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

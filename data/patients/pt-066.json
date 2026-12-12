@@ -1,0 +1,97 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-066",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-066",
+        "name": [
+          {
+            "family": "Patel",
+            "given": [
+              "Omar"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1980-03-06"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-066-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-066-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-066"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/obs-pt-066-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-pt-066-2",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/pt-066"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 25.8,
+          "unit": "kg/m2"
+        },
+        "effectiveDateTime": "2026-10-25"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-066-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-066-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-066"
+        },
+        "date": "2026-08-30T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "QW5udWFsIHdlbGxuZXNzIHZpc2l0LiBJbW11bml6YXRpb25zIHVwIHRvIGRhdGUuIENvdW5zZWxlZCBvbiBkaWV0IGFuZCBhY3Rpdml0eS4="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-085",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-085",
+        "name": [
+          {
+            "family": "Silva",
+            "given": [
+              "Ben"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1958-02-25"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-085-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-085-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-085"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-085-2",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-085-2",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-085"
+        },
+        "date": "2026-08-11T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "VGVsZWhlYWx0aCBjaGVjay1pbi4gTm8gbmV3IGNvbmNlcm5zIHRvZGF5LiBSZXZpZXdlZCBob21lIGV4ZXJjaXNlIHBsYW4u"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-085-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-085-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-085"
+        },
+        "date": "2026-09-05T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "SW50YWtlIHZpdGFsczogaGVpZ2h0IDE3NSBjbSwgd2VpZ2h0IDEwNCBrZy4gUGF0aWVudCBpbnRlcmVzdGVkIGluIG1lZGljYWwgd2VpZ2h0IG1hbmFnZW1lbnQu"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

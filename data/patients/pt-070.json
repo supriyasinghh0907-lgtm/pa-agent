@@ -1,0 +1,97 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-070",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-070",
+        "name": [
+          {
+            "family": "Brooks",
+            "given": [
+              "Hana"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1968-06-05"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-070-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-070-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-070"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/obs-pt-070-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-pt-070-2",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/pt-070"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 33.0,
+          "unit": "kg/m2"
+        },
+        "effectiveDateTime": "2026-09-13"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-070-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-070-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-070"
+        },
+        "date": "2026-09-02T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "QW5udWFsIHdlbGxuZXNzIHZpc2l0LiBJbW11bml6YXRpb25zIHVwIHRvIGRhdGUuIENvdW5zZWxlZCBvbiBkaWV0IGFuZCBhY3Rpdml0eS4="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

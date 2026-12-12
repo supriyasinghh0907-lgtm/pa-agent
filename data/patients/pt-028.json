@@ -1,0 +1,100 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-028",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-028",
+        "name": [
+          {
+            "family": "Jensen",
+            "given": [
+              "Tara"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1970-01-27"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-028-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-028-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-028"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-028-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-028-2",
+        "subject": {
+          "reference": "Patient/pt-028"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E78.5",
+              "display": "Hyperlipidemia, unspecified"
+            }
+          ],
+          "text": "Hyperlipidemia, unspecified"
+        },
+        "onsetDateTime": "2025-06-08"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-028-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-028-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-028"
+        },
+        "date": "2026-09-27T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "VGVsZWhlYWx0aCBjaGVjay1pbi4gTm8gbmV3IGNvbmNlcm5zIHRvZGF5LiBSZXZpZXdlZCBob21lIGV4ZXJjaXNlIHBsYW4u"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

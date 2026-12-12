@@ -1,0 +1,144 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-090",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-090",
+        "name": [
+          {
+            "family": "Tanaka",
+            "given": [
+              "Jo"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1962-05-02"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-090-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-090-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-090"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-090-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-090-2",
+        "subject": {
+          "reference": "Patient/pt-090"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.9",
+              "display": "Type 2 diabetes mellitus without complications"
+            }
+          ],
+          "text": "Type 2 diabetes mellitus without complications"
+        },
+        "onsetDateTime": "2025-11-23"
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-090-3",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-090-3",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-090"
+        },
+        "medicationCodeableConcept": {
+          "text": "metformin 1000 mg twice daily"
+        },
+        "effectivePeriod": {
+          "start": "2026-03-15",
+          "end": "2026-09-11"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-090-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-090-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-090"
+        },
+        "date": "2026-09-25T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "UGF0aWVudCBjYWxsZWQgd2l0aCBxdWVzdGlvbnMgYWJvdXQgcGhhcm1hY3kgaG91cnMuIE5vIGNsaW5pY2FsIGNoYW5nZXMu"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-090-5",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-090-5",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-090"
+        },
+        "date": "2026-08-14T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RW5kb2NyaW5vbG9neSByZXZpZXc6IGxhYnMgZG8gbm90IHN1cHBvcnQgdHlwZSAyIGRpYWJldGVzOyBkaWFnbm9zaXMgb24gcHJvYmxlbSBsaXN0IGFwcGVhcnMgdG8gYmUgYSBjb2RpbmcgZXJyb3IuIFBhdGllbnQgc2Vla2luZyBtZWRpY2F0aW9uIGZvciB3ZWlnaHQgbG9zcy4="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

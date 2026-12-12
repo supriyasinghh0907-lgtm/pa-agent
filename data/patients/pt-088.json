@@ -1,0 +1,144 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-088",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-088",
+        "name": [
+          {
+            "family": "Okafor",
+            "given": [
+              "Uma"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1989-07-06"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-088-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-088-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-088"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-088-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-088-2",
+        "subject": {
+          "reference": "Patient/pt-088"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.50",
+              "display": "Arthropathic psoriasis"
+            }
+          ],
+          "text": "Arthropathic psoriasis"
+        },
+        "onsetDateTime": "2024-08-02"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-088-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-088-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-088"
+        },
+        "date": "2026-09-01T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "Rm9sbG93LXVwIHZpc2l0LiBQYXRpZW50IHJlcG9ydHMgc3RhYmxlIGVuZXJneSBhbmQgZ29vZCBzbGVlcC4gVml0YWxzIHdpdGhpbiBub3JtYWwgbGltaXRzLg=="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-088-4",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-088-4",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-088"
+        },
+        "medicationCodeableConcept": {
+          "text": "methotrexate 15 mg weekly"
+        },
+        "effectivePeriod": {
+          "start": "2026-05-16",
+          "end": "2026-10-13"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-088-5",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-088-5",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-088"
+        },
+        "date": "2026-09-04T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "TWVkIHJlY29uY2lsaWF0aW9uOiBtZXRob3RyZXhhdGUgd2FzIHN0b3BwZWQgYWZ0ZXIgdHdvIHdlZWtzIGJlY2F1c2Ugb2YgbmF1c2VhOyB0aGUgbG9uZyBtZWRpY2F0aW9uIGVudHJ5IGlzIGEgY2hhcnRpbmcgZXJyb3Iu"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

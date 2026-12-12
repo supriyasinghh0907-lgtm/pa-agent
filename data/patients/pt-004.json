@@ -1,0 +1,118 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-004",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-004",
+        "name": [
+          {
+            "family": "Brooks",
+            "given": [
+              "Yusuf"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1960-06-19"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-004-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-004-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-004"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-004-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-004-2",
+        "subject": {
+          "reference": "Patient/pt-004"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "K50.90",
+              "display": "Crohn's disease, unspecified"
+            }
+          ],
+          "text": "Crohn's disease, unspecified"
+        },
+        "onsetDateTime": "2025-04-26"
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-004-3",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-004-3",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-004"
+        },
+        "medicationCodeableConcept": {
+          "text": "methotrexate 15 mg weekly"
+        },
+        "effectivePeriod": {
+          "start": "2026-06-01",
+          "end": "2026-09-29"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-004-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-004-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-004"
+        },
+        "date": "2026-08-21T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "Rm9sbG93LXVwIHZpc2l0LiBQYXRpZW50IHJlcG9ydHMgc3RhYmxlIGVuZXJneSBhbmQgZ29vZCBzbGVlcC4gVml0YWxzIHdpdGhpbiBub3JtYWwgbGltaXRzLg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

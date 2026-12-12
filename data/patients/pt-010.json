@@ -1,0 +1,118 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-010",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-010",
+        "name": [
+          {
+            "family": "Eriksen",
+            "given": [
+              "Quinn"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1975-07-12"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-010-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-010-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-010"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-010-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-010-2",
+        "subject": {
+          "reference": "Patient/pt-010"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M06.9",
+              "display": "Rheumatoid arthritis, unspecified"
+            }
+          ],
+          "text": "Rheumatoid arthritis, unspecified"
+        },
+        "onsetDateTime": "2025-10-02"
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-010-3",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-010-3",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-010"
+        },
+        "medicationCodeableConcept": {
+          "text": "methotrexate 15 mg weekly"
+        },
+        "effectivePeriod": {
+          "start": "2026-07-31",
+          "end": "2026-10-14"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-010-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-010-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-010"
+        },
+        "date": "2026-08-04T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "VGVsZWhlYWx0aCBjaGVjay1pbi4gTm8gbmV3IGNvbmNlcm5zIHRvZGF5LiBSZXZpZXdlZCBob21lIGV4ZXJjaXNlIHBsYW4u"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-072",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-072",
+        "name": [
+          {
+            "family": "Jensen",
+            "given": [
+              "Omar"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1979-01-14"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-072-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-072-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-072"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/obs-pt-072-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-pt-072-2",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/pt-072"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 33.0,
+          "unit": "kg/m2"
+        },
+        "effectiveDateTime": "2026-09-29"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-072-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-072-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-072"
+        },
+        "date": "2026-09-09T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "QW5udWFsIHdlbGxuZXNzIHZpc2l0LiBJbW11bml6YXRpb25zIHVwIHRvIGRhdGUuIENvdW5zZWxlZCBvbiBkaWV0IGFuZCBhY3Rpdml0eS4="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

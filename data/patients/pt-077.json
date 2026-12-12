@@ -1,0 +1,126 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-077",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-077",
+        "name": [
+          {
+            "family": "Brooks",
+            "given": [
+              "Gus"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1969-04-04"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-077-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-077-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-077"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-077-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-077-2",
+        "subject": {
+          "reference": "Patient/pt-077"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "K50.90",
+              "display": "Crohn's disease, unspecified"
+            }
+          ],
+          "text": "Crohn's disease, unspecified"
+        },
+        "onsetDateTime": "2023-03-23"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-077-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-077-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-077"
+        },
+        "date": "2026-10-24T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "UGF0aWVudCBjYWxsZWQgd2l0aCBxdWVzdGlvbnMgYWJvdXQgcGhhcm1hY3kgaG91cnMuIE5vIGNsaW5pY2FsIGNoYW5nZXMu"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-077-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-077-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-077"
+        },
+        "date": "2026-09-04T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "UmhldW1hdG9sb2d5IHZpc2l0LiBQYXRpZW50IGNvbXBsZXRlZCA1IG1vbnRocyBvZiBtZXRob3RyZXhhdGUgMTUgbWcgd2Vla2x5IHdpdGggaW5hZGVxdWF0ZSByZXNwb25zZS4gSm9pbnQgc3dlbGxpbmcgcGVyc2lzdHMu"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

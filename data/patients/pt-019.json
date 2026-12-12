@@ -1,0 +1,118 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-019",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-019",
+        "name": [
+          {
+            "family": "Diaz",
+            "given": [
+              "Dara"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1972-07-27"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-019-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-019-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-019"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-019-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-019-2",
+        "subject": {
+          "reference": "Patient/pt-019"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.9",
+              "display": "Type 2 diabetes mellitus without complications"
+            }
+          ],
+          "text": "Type 2 diabetes mellitus without complications"
+        },
+        "onsetDateTime": "2024-01-12"
+      }
+    },
+    {
+      "fullUrl": "MedicationStatement/med-pt-019-3",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-pt-019-3",
+        "status": "stopped",
+        "subject": {
+          "reference": "Patient/pt-019"
+        },
+        "medicationCodeableConcept": {
+          "text": "metformin 1000 mg twice daily"
+        },
+        "effectivePeriod": {
+          "start": "2026-03-30",
+          "end": "2026-09-26"
+        }
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-019-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-019-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-019"
+        },
+        "date": "2026-09-01T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "UGF0aWVudCBjYWxsZWQgd2l0aCBxdWVzdGlvbnMgYWJvdXQgcGhhcm1hY3kgaG91cnMuIE5vIGNsaW5pY2FsIGNoYW5nZXMu"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-040",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-040",
+        "name": [
+          {
+            "family": "Fofana",
+            "given": [
+              "Tara"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1956-04-21"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-040-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-040-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-040"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "summit_medicare_partd"
+            },
+            "display": "summit_medicare_partd"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-040-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-040-2",
+        "subject": {
+          "reference": "Patient/pt-040"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.9",
+              "display": "Type 2 diabetes mellitus without complications"
+            }
+          ],
+          "text": "Type 2 diabetes mellitus without complications"
+        },
+        "onsetDateTime": "2022-12-11"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-040-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-040-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-040"
+        },
+        "date": "2026-09-22T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "Rm9sbG93LXVwIHZpc2l0LiBQYXRpZW50IHJlcG9ydHMgc3RhYmxlIGVuZXJneSBhbmQgZ29vZCBzbGVlcC4gVml0YWxzIHdpdGhpbiBub3JtYWwgbGltaXRzLg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

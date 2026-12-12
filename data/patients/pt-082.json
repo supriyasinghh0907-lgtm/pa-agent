@@ -1,0 +1,126 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/pt-082",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-082",
+        "name": [
+          {
+            "family": "Haddad",
+            "given": [
+              "Sam"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1978-07-28"
+      }
+    },
+    {
+      "fullUrl": "Coverage/cov-pt-082-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-pt-082-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/pt-082"
+        },
+        "payor": [
+          {
+            "identifier": {
+              "value": "northwind_commercial"
+            },
+            "display": "northwind_commercial"
+          }
+        ],
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-12-31"
+        }
+      }
+    },
+    {
+      "fullUrl": "Condition/cond-pt-082-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pt-082-2",
+        "subject": {
+          "reference": "Patient/pt-082"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M06.9",
+              "display": "Rheumatoid arthritis, unspecified"
+            }
+          ],
+          "text": "Rheumatoid arthritis, unspecified"
+        },
+        "onsetDateTime": "2023-09-18"
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-082-3",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-082-3",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-082"
+        },
+        "date": "2026-09-20T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "Rm9sbG93LXVwIHZpc2l0LiBQYXRpZW50IHJlcG9ydHMgc3RhYmxlIGVuZXJneSBhbmQgZ29vZCBzbGVlcC4gVml0YWxzIHdpdGhpbiBub3JtYWwgbGltaXRzLg=="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "DocumentReference/note-pt-082-4",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "note-pt-082-4",
+        "status": "current",
+        "meta": {
+          "source": "urn:source:ehr-interface"
+        },
+        "subject": {
+          "reference": "Patient/pt-082"
+        },
+        "date": "2026-08-07T10:00:00Z",
+        "type": {
+          "text": "Progress note"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "UmhldW0gZi91OiBmYWlsZWQgTVRYIHg2IG1vICgxNSBtZyBxd2spLCBwZXJzaXN0ZW50IHN5bm92aXRpcyBpbiBib3RoIHdyaXN0cy4="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
