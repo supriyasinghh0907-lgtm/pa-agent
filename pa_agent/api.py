@@ -10,6 +10,7 @@ import os
 import secrets
 
 from fastapi import Depends, FastAPI, Header, HTTPException, Request
+from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, Field
 
 from .pipeline import Context, make_agent
@@ -21,8 +22,8 @@ DEMO_ACCESS_KEY = os.environ.get("DEMO_ACCESS_KEY", "")
 
 
 def require_demo_key(request: Request, x_demo_key: str = Header("", description="Demo access key (ask the author)")):
-    """When DEMO_ACCESS_KEY is set, every call except /health needs it, so strangers can't run up API costs."""
-    if request.url.path == "/health":
+    """When DEMO_ACCESS_KEY is set, every call except / and /health needs it, so strangers can't run up API costs."""
+    if request.url.path in ("/", "/health"):
         return
     if DEMO_ACCESS_KEY and not secrets.compare_digest(x_demo_key, DEMO_ACCESS_KEY):
         raise HTTPException(401, "Missing or wrong X-Demo-Key header")
@@ -66,6 +67,11 @@ def _call(fn, *args, **kwargs):
         raise HTTPException(404, f"Not found: {e}")
     except ValueError as e:
         raise HTTPException(422, str(e))
+
+
+@app.get("/", include_in_schema=False)
+def home():
+    return RedirectResponse("/docs")
 
 
 @app.get("/health")
