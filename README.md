@@ -138,7 +138,7 @@ The pharmacy claims check alone removed 3 of the 5 unsafe approvals, with no AI:
 | Injections flagged by the agent | not measured | 3 (case-091, 092, 094) |
 | Final accuracy | 100% | 100% |
 | Final unsafe approvals | 0 | 0 |
-| Tokens per case | about 4,900 | about 9,100 |
+| Tokens per case | about 4,750 | about 9,140 |
 | Median latency | 23 s | 30 s |
 
 The guardrails made the final results perfect both times, so the real gain is in the AI itself. Before, the agent recommended approval on 9 fraud cases that only the pharmacy-claims and prescriber checks stopped. Now it checks claims and the NPI itself and sends those to a clinician.
