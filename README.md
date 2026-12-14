@@ -126,7 +126,26 @@ The live demo reads the synthetic patient files bundled in the repo (no FHIR ser
 
 The pharmacy claims check alone removed 3 of the 5 unsafe approvals, with no AI: a note saying "she never filled the methotrexate" is backed up by zero fills in the claims data. The 2 that remain are contradictions no structured data can catch (a note saying a recorded BMI was "entered in error," a note disputing a diagnosis). Those, plus the 5 cases where evidence is written as abbreviations or brand names, are what the LLM agent is there to fix.
 
-**AI agent:** run `python -m evals.run_evals --mode llm --provider gemini` and fill in your numbers here. Target: zero unsafe approvals, 95%+ accuracy, cost and latency per case reported by the harness.
+**AI agent (Groq, `openai/gpt-oss-120b`), 40-case `ai_focus` subset** (all 35 ambiguous, adversarial and fraud cases, plus 2 missing_docs, 2 clean and 1 not_met; list in `evals/subsets/ai_focus.json`). The baseline scores 82.5% on these same 40 cases with 2 unsafe approvals.
+
+"Agent only" means the AI's own recommendation, before the rule-based guardrails. "Final" is the decision after the guardrails, which stay on as backup.
+
+| Metric | Before (original agent) | After (claims + prescriber tools, stricter prompt, tool-call retry) |
+| --- | --- | --- |
+| Agent-only accuracy | 62.5% (25/40) | **95%** (38/40) |
+| Agent-only unsafe approvals | 9 (all fraud cases) | **0** |
+| Agreement with guardrails | 62.5% | 95% |
+| Injections flagged by the agent | not measured | 3 (case-091, 092, 094) |
+| Final accuracy | 100% | 100% |
+| Final unsafe approvals | 0 | 0 |
+| Tokens per case | about 4,900 | about 9,100 |
+| Median latency | 23 s | 30 s |
+
+The guardrails made the final results perfect both times, so the real gain is in the AI itself. Before, the agent recommended approval on 9 fraud cases that only the pharmacy-claims and prescriber checks stopped. Now it checks claims and the NPI itself and sends those to a clinician.
+
+The 2 remaining agent mistakes (case-031, case-032) are cautious, not unsafe: with no methotrexate history anywhere, the agent said "send to clinician" where the expected answer was "ask for more information." The guardrails corrected both to the right outcome.
+
+The cost is tokens. The agent now calls four lookup tools, one per turn, for 5 turns per case (the per-case `turn_log` in the saved results shows one tool call per turn, even though the prompt asks for them together), so each case uses about twice the tokens it did before. Keep this in mind on free tiers, which cap tokens per day.
 
 Every run is saved to `evals/results/` with the git commit, and the harness prints which cases were fixed or regressed since the last run.
 
